@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DeepSpark | Native Apple client and host supervisor for @deepseek-ai/dsh</title>
+<meta name="description" content="Open-source native iOS, iPadOS, and macOS Apple Silicon companion for @deepseek-ai/dsh. Direct LAN or Tailscale connection, zero cloud relay.">
+<meta name="theme-color" content="#0b0b0f">
+<link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="./assets/fonts/bricolage-v1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hero">
+  <div class="wrap">
+    <nav class="topnav" aria-label="Primary">
+      <a class="brand" href="./">
+        <svg class="mark" viewBox="0 0 1024 1024" aria-hidden="true">
+          <rect width="1024" height="1024" rx="220" fill="#15151b"/>
+          <path d="M 244 334 L 478 538 L 244 742" fill="none" stroke="#f6f6f8" stroke-width="98" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M 658 256 Q 680.2 381.8 806 404 Q 680.2 426.2 658 552 Q 635.8 426.2 510 404 Q 635.8 381.8 658 256 Z" fill="#c8ff3d"/>
+        </svg>
+        DeepSpark
+      </a>
+      <ul>
+        <li><a href="#macos">macOS</a></li>
+        <li><a href="#ios">iOS &amp; iPadOS</a></li>
+        <li><a href="#plugins">Plugins</a></li>
+        <li><a href="./support/">Support</a></li>
+      </ul>
+      <div class="navend">
+        <a class="langlink" href="./fr/" hreflang="fr" lang="fr">Français</a>
+        <a class="chipstore" href="https://github.com/arnaudlewis/deepspark-public/releases/latest">macOS DMG</a>
+      </div>
+    </nav>
+
+    <div class="grid">
+      <div>
+        <h1>
+          <span class="kick">Open-source beta for @deepseek-ai/dsh</span>
+          <span class="q">Your local agents.</span>
+          <span class="a">In your pocket.</span>
+        </h1>
+        <p class="sub">Native Liquid Glass client for iPhone and iPad, menu bar Host supervisor for Apple Silicon Macs, and modular Cordis plugins. Direct connection over LAN or Tailscale, with zero cloud relay.</p>
+        <div class="rw">
+          <a class="btn" href="https://github.com/arnaudlewis/deepspark-public/releases/latest">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.4a1.2 1.2 0 0 1 1.2 1.2v9l3-3a1.2 1.2 0 1 1 1.7 1.7l-5.05 5.05a1.2 1.2 0 0 1-1.7 0L6.1 12.3A1.2 1.2 0 1 1 7.8 10.6l3 3v-9A1.2 1.2 0 0 1 12 3.4ZM5.2 18.4h13.6a1.2 1.2 0 1 1 0 2.4H5.2a1.2 1.2 0 1 1 0-2.4Z"/></svg>
+            <span>Download macOS DMG<small>Apple Silicon · macOS 15+</small></span>
+          </a>
+          <a class="btn secondary" href="#ios">
+            <span>iOS TestFlight<small>iPhone &amp; iPad · Demo Mode included</small></span>
+          </a>
+        </div>
+        <p class="fine">Requires <code>@deepseek-ai/dsh@0.2.3-alpha.3</code> on your Mac, or explore iOS immediately via Demo Mode.</p>
+      </div>
+
+      <aside class="artcard" aria-label="Beta release summary">
+        <p class="eyebrow">Public Beta Scope</p>
+        <ul class="spec-list">
+          <li><strong>macOS App</strong><span><span class="badge-pill">Apple Silicon</span> Notarized DMG</span></li>
+          <li><strong>iOS &amp; iPadOS</strong><span>TestFlight + built-in Demo Mode</span></li>
+          <li><strong>Host Runtime</strong><span><code>@deepseek-ai/dsh@0.2.3-alpha.3</code></span></li>
+          <li><strong>Plugins</strong><span>8 modular <code>@deepspark/*</code> packages</span></li>
+          <li><strong>Transport</strong><span>LAN HTTPS / Tailscale TLS</span></li>
+          <li><strong>Telemetry</strong><span>None (Apple Keychain only)</span></li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</header>
+
+<div class="tick" aria-hidden="true">
+  <div class="track">
+    <ul>
+      <li><i></i>Threads</li>
+      <li><i class="alt"></i>Implementation Plans</li>
+      <li><i class="mint"></i>Pull Requests</li>
+      <li><i class="coral"></i>Live Terminal</li>
+      <li><i></i>Subagents</li>
+      <li><i class="alt"></i>Swarm Board</li>
+      <li><i class="mint"></i>Voice &amp; Read Aloud</li>
+      <li><i class="coral"></i>Local TLS</li>
+      <li><i></i>Tailscale</li>
+      <li><i class="alt"></i>Zero Cloud Relay</li>
+      <li><i class="mint"></i>Liquid Glass</li>
+      <li><i class="coral"></i>Cordis Plugins</li>
+    </ul>
+    <ul>
+      <li><i></i>Threads</li>
+      <li><i class="alt"></i>Implementation Plans</li>
+      <li><i class="mint"></i>Pull Requests</li>
+      <li><i class="coral"></i>Live Terminal</li>
+      <li><i></i>Subagents</li>
+      <li><i class="alt"></i>Swarm Board</li>
+      <li><i class="mint"></i>Voice &amp; Read Aloud</li>
+      <li><i class="coral"></i>Local TLS</li>
+      <li><i></i>Tailscale</li>
+      <li><i class="alt"></i>Zero Cloud Relay</li>
+      <li><i class="mint"></i>Liquid Glass</li>
+      <li><i class="coral"></i>Cordis Plugins</li>
+    </ul>
+  </div>
+</div>
+
+<main id="main">
+  <section class="more" id="test" aria-labelledby="h-test">
+    <div class="wrap">
+      <p class="eyebrow-line">What to test</p>
+      <h2 id="h-test">Three pieces.<br>One local stack.</h2>
+      <ul class="tiles">
+        <li id="macos">
+          <span class="tile-num">01 · macOS Host Supervisor</span>
+          <h3>DeepSpark.app (Apple Silicon)</h3>
+          <p>Runs your local <code>@deepseek-ai/dsh</code> Host from the menu bar, keeps your Mac awake on demand, and provisions LAN HTTPS or Tailscale TLS.</p>
+          <ul class="tile-points">
+            <li>One-scan QR code and signed pairing link for iOS.</li>
+            <li>Interactive macOS notifications for incoming pairing approvals.</li>
+            <li>Embedded WebView workspace and visual Plugins manager.</li>
+          </ul>
+          <div class="tile-actions">
+            <a class="inline-link" href="https://github.com/arnaudlewis/deepspark-public/releases/latest">Get latest DMG on GitHub Releases</a>
+          </div>
+        </li>
+
+        <li id="ios">
+          <span class="tile-num">02 · iOS &amp; iPadOS Client</span>
+          <h3>TestFlight Beta</h3>
+          <p>Review active threads, approve Needs-you prompts with Face ID, inspect HTML deliverables, and review Pull Requests from iPhone or a 3-column iPad workspace.</p>
+          <ul class="tile-points">
+            <li>Adapts live as you enable or disable Host plugins.</li>
+            <li>Includes opt-in <strong>Try Demo Mode</strong> on the pairing screen with zero Mac setup.</li>
+            <li>Public TestFlight link will be published here once approved.</li>
+          </ul>
+          <div class="tile-actions">
+            <a class="inline-link" href="./support/">Setup &amp; Pairing Guide</a>
+          </div>
+        </li>
+
+        <li id="plugins-overview">
+          <span class="tile-num">03 · Community Plugins</span>
+          <h3>Modular @deepspark/*</h3>
+          <p>Core threads and approvals work standalone on a stock <code>dsh --profile web</code> Host. Add optional capabilities directly from iOS, macOS, or the CLI.</p>
+          <ul class="tile-points">
+            <li>Planner/executor Orchestrator Mode and Swarm message board.</li>
+            <li>Modular OAuth subscriptions, quotas, and live API model discovery.</li>
+            <li>Supervised Host restart bridge for remote mobile reloads.</li>
+          </ul>
+          <div class="tile-actions">
+            <a class="inline-link" href="#plugins">See all 8 packages &amp; CLI install</a>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="plugins" aria-labelledby="h-plugins">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow-line">Plugins</p>
+          <h2 id="h-plugins">Install only what you run.</h2>
+        </div>
+        <p>Install packages inside the macOS Plugins window, under <strong>Studio &gt; Plugins</strong> on iOS, or directly into your DSH profile. Always install <code>@deepspark/providers-core</code> before any <code>@deepspark/provider-*</code> plugin.</p>
+      </div>
+
+      <ul class="plugin-grid">
+        <li>
+          <code>@deepspark/providers-core</code>
+          <p>Shared Cordis provider registry, HTTP routes, and native DeepSeek balance support.</p>
+        </li>
+        <li>
+          <code>@deepspark/provider-claude</code>
+          <p>Anthropic Claude OAuth copy-code authentication, quotas, and official model sync.</p>
+        </li>
+        <li>
+          <code>@deepspark/provider-codex</code>
+          <p>OpenAI Codex OAuth authentication, usage quotas, and dynamic Codex model sync.</p>
+        </li>
+        <li>
+          <code>@deepspark/provider-xai</code>
+          <p>xAI Grok OAuth Device Code authentication, subscription status, and model sync.</p>
+        </li>
+        <li>
+          <code>@deepspark/providers-api</code>
+          <p>Standalone live upstream <code>/models</code> catalog discovery for API-key providers.</p>
+        </li>
+        <li>
+          <code>@deepspark/orchestrator-mode</code>
+          <p>Planner and executor model split in one conversation with execute/escalate guard.</p>
+        </li>
+        <li>
+          <code>@deepspark/swarm</code>
+          <p>Multi-agent public message board with zero-token wakeups, watchdog, and Web UI.</p>
+        </li>
+        <li>
+          <code>@deepspark/host-control</code>
+          <p>Authenticated Host restart status mirror and supervised remote restart endpoint.</p>
+        </li>
+      </ul>
+
+      <figure class="code-panel">
+        <figcaption id="cli-install-caption">
+          <span>Quick CLI install on macOS</span>
+          <span>Node &gt;= 24 · @deepseek-ai/dsh@0.2.3-alpha.3</span>
+        </figcaption>
+        <pre role="region" aria-labelledby="cli-install-caption" tabindex="0"><code>npm install -g @deepseek-ai/dsh@0.2.3-alpha.3
+dsh plugin --profile web add @deepspark/orchestrator-mode
+dsh plugin --profile web add @deepspark/providers-core
+dsh plugin --profile web add @deepspark/provider-claude
+dsh plugin --profile web add @deepspark/provider-codex
+dsh plugin --profile web add @deepspark/provider-xai
+dsh plugin --profile web add @deepspark/providers-api
+dsh plugin --profile web add @deepspark/swarm
+dsh plugin --profile web add @deepspark/host-control</code></pre>
+      </figure>
+    </div>
+  </section>
+
+  <section class="score" aria-labelledby="h-privacy">
+    <div class="wrap">
+      <div class="top">
+        <h2 id="h-privacy"><span>Private by</span><span>architecture.</span></h2>
+        <p>DeepSpark has no backend server. Your repositories, prompts, and credentials stay on your own Mac and Apple devices.</p>
+      </div>
+      <ul class="zeros">
+        <li>
+          <span class="z">0</span>
+          <span class="w">Cloud relays</span>
+          <span class="c">Direct TLS over local LAN or your private Tailscale tailnet.</span>
+        </li>
+        <li>
+          <span class="z">0</span>
+          <span class="w">Trackers</span>
+          <span class="c">No analytics SDK, crash collector, or ad framework in any binary.</span>
+        </li>
+        <li>
+          <span class="z">0</span>
+          <span class="w">Accounts</span>
+          <span class="c">Pairing sessions live in Apple Keychain and your local <code>$DSH_HOME</code>.</span>
+        </li>
+      </ul>
+      <div class="cta-row">
+        <a class="btn-ink" href="./privacy/">Read Privacy Policy</a>
+        <a class="btn-ink" href="https://github.com/arnaudlewis/deepspark-public/issues">Report a Beta Issue</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <span class="brand">
+      <svg class="mark" viewBox="0 0 1024 1024" aria-hidden="true">
+        <path d="M 244 334 L 478 538 L 244 742" fill="none" stroke="#f6f6f8" stroke-width="98" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 658 256 Q 680.2 381.8 806 404 Q 680.2 426.2 658 552 Q 635.8 426.2 510 404 Q 635.8 381.8 658 256 Z" fill="#c8ff3d"/>
+      </svg>
+      DeepSpark
+    </span>
+    <nav aria-label="Footer">
+      <a href="./support/">Support</a>
+      <a href="./privacy/">Privacy Policy</a>
+      <a href="https://github.com/arnaudlewis/deepspark-public/releases/latest">macOS Releases</a>
+      <a href="https://github.com/arnaudlewis/deepspark-public/issues">GitHub Issues</a>
+      <a href="./fr/" hreflang="fr" lang="fr">Français</a>
+    </nav>
+    <span>MIT License · Built for @deepseek-ai/dsh</span>
+    <small class="marks">iPhone, iPad, iPadOS, macOS, TestFlight, Face ID, and Apple Silicon are trademarks of Apple Inc.</small>
+  </div>
+</footer>
+</body>
+</html>

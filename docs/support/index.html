@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Support | DeepSpark</title>
+<meta name="description" content="Getting started, pairing instructions, plugin compatibility, and issue tracker for DeepSpark iOS, iPadOS, and macOS.">
+<meta name="theme-color" content="#0b0b0f">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/bricolage-v1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="wrap">
+  <nav class="topnav" aria-label="Primary">
+    <a class="brand" href="../">
+      <svg class="mark" viewBox="0 0 1024 1024" aria-hidden="true">
+        <rect width="1024" height="1024" rx="220" fill="#15151b"/>
+        <path d="M 244 334 L 478 538 L 244 742" fill="none" stroke="#f6f6f8" stroke-width="98" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 658 256 Q 680.2 381.8 806 404 Q 680.2 426.2 658 552 Q 635.8 426.2 510 404 Q 635.8 381.8 658 256 Z" fill="#c8ff3d"/>
+      </svg>
+      DeepSpark
+    </a>
+    <div class="navend">
+      <a class="langlink" href="../fr/support/" hreflang="fr" lang="fr">Français</a>
+      <a class="chipstore" href="https://github.com/arnaudlewis/deepspark-public/releases/latest">macOS DMG</a>
+    </div>
+  </nav>
+</header>
+
+<main id="main" class="doc">
+  <p class="eyebrow-line">Support</p>
+  <h1>DeepSpark Support</h1>
+
+  <div class="clear">
+    <p>Need help pairing your Mac Host or testing the iOS beta? Follow the steps below or open a ticket on the public issue tracker.</p>
+  </div>
+
+  <h2>Getting Started</h2>
+  <ol>
+    <li>Install <code>@deepseek-ai/dsh@0.2.3-alpha.3</code> or download and run <strong>DeepSpark.app</strong> on your Apple Silicon Mac from <a href="https://github.com/arnaudlewis/deepspark-public/releases/latest">GitHub Releases</a>.</li>
+    <li>Open <strong>DeepSpark</strong> on iPhone or iPad.</li>
+    <li>On the welcome screen, choose one of the three pairing options:
+      <ul>
+        <li>Enter your Mac's Tailscale or LAN URL under <strong>Request Access</strong> and approve the pairing code on your Mac.</li>
+        <li>Scan the pairing QR code or paste a signed launch link from <strong>DeepSpark.app &rarr; Pair iOS Device…</strong>.</li>
+        <li>Tap <strong>Launch Demo</strong> under <strong>Try Demo Mode</strong> to explore the interface with local sample data.</li>
+      </ul>
+    </li>
+  </ol>
+
+  <h2>Frequently Asked Questions</h2>
+
+  <h3>Why does DeepSpark need a Mac Host?</h3>
+  <p>DeepSpark iOS &amp; iPadOS is a native remote companion for your local <code>@deepseek-ai/dsh</code> runtime. Your code, Git repositories, and tools stay on your Mac while you review diffs, pull requests, plans, and terminals from iPhone or iPad.</p>
+
+  <h3>Which optional plugins work out of the box?</h3>
+  <p>DeepSpark adapts automatically to the plugins enabled on your Host (<code>Timeline</code>, <code>Forge/PRs</code>, <code>Terminal</code>, <code>Voice &amp; Read Aloud</code>, <code>Connectors</code>, <code>Session Search</code>, <code>Goal</code>, <code>Orchestrator Mode</code>, and <code>Provider Quotas</code>). With zero optional plugins (<code>dsh --profile web</code>), core threads and approvals work standalone.</p>
+
+  <h3>Where do I report bugs or ask questions?</h3>
+  <p>Open an issue on the <a href="https://github.com/arnaudlewis/deepspark-public/issues">DeepSpark public issue tracker</a>. Include your macOS or iOS build number and steps to reproduce.</p>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <a class="brand" href="../">DeepSpark</a>
+    <nav aria-label="Footer">
+      <a href="../">Home</a>
+      <a href="../privacy/">Privacy Policy</a>
+      <a href="https://github.com/arnaudlewis/deepspark-public/issues">GitHub Issues</a>
+      <a href="../fr/support/" hreflang="fr" lang="fr">Français</a>
+    </nav>
+    <span>MIT License · Built for @deepseek-ai/dsh</span>
+  </div>
+</footer>
+</body>
+</html>

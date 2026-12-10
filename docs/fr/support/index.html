@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Support | DeepSpark</title>
+<meta name="description" content="Guide de démarrage, jumelage avec votre Mac, compatibilité des plugins et suivi des bugs pour DeepSpark iOS, iPadOS et macOS.">
+<meta name="theme-color" content="#0b0b0f">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fonts/bricolage-v1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+
+<header class="wrap">
+  <nav class="topnav" aria-label="Navigation principale">
+    <a class="brand" href="../">
+      <svg class="mark" viewBox="0 0 1024 1024" aria-hidden="true">
+        <rect width="1024" height="1024" rx="220" fill="#15151b"/>
+        <path d="M 244 334 L 478 538 L 244 742" fill="none" stroke="#f6f6f8" stroke-width="98" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 658 256 Q 680.2 381.8 806 404 Q 680.2 426.2 658 552 Q 635.8 426.2 510 404 Q 635.8 381.8 658 256 Z" fill="#c8ff3d"/>
+      </svg>
+      DeepSpark
+    </a>
+    <div class="navend">
+      <a class="langlink" href="../../support/" hreflang="en" lang="en">English</a>
+      <a class="chipstore" href="https://github.com/arnaudlewis/deepspark-public/releases/latest">DMG macOS</a>
+    </div>
+  </nav>
+</header>
+
+<main id="main" class="doc">
+  <p class="eyebrow-line">Support</p>
+  <h1>Assistance DeepSpark</h1>
+
+  <div class="clear">
+    <p>Besoin d'aide pour jumeler ton hôte Mac ou tester la bêta iOS ? Suis les étapes ci-dessous ou ouvre un ticket sur le dépôt public.</p>
+  </div>
+
+  <h2>Démarrage rapide</h2>
+  <ol>
+    <li>Installe <code>@deepseek-ai/dsh@0.2.3-alpha.3</code> ou télécharge et lance <strong>DeepSpark.app</strong> sur ton Mac Apple Silicon depuis <a href="https://github.com/arnaudlewis/deepspark-public/releases/latest">GitHub Releases</a>.</li>
+    <li>Ouvre <strong>DeepSpark</strong> sur iPhone ou iPad.</li>
+    <li>Sur l'écran d'accueil, choisis l'une des trois options de jumelage :
+      <ul>
+        <li>Saisis l'URL Tailscale ou LAN de ton Mac dans <strong>Demander l'accès</strong> puis approuve le code sur ton Mac.</li>
+        <li>Scanne le code QR de jumelage ou colle le lien signé depuis <strong>DeepSpark.app &rarr; Jumeler un appareil iOS…</strong>.</li>
+        <li>Appuie sur <strong>Lancer la démo</strong> dans <strong>Essayer le mode démo</strong> pour explorer l'interface avec des données d'exemple locales.</li>
+      </ul>
+    </li>
+  </ol>
+
+  <h2>Questions fréquentes</h2>
+
+  <h3>Pourquoi DeepSpark nécessite-t-il un hôte Mac ?</h3>
+  <p>DeepSpark iOS &amp; iPadOS est un compagnon natif à distance pour ton runtime local <code>@deepseek-ai/dsh</code>. Ton code, tes dépôts Git et tes outils restent sur ton Mac pendant que tu relis diffs, pull requests, plans et terminaux depuis iPhone ou iPad.</p>
+
+  <h3>Quels plugins optionnels fonctionnent automatiquement ?</h3>
+  <p>DeepSpark s'adapte en temps réel aux plugins activés sur ton hôte (<code>Timeline</code>, <code>Forge/PRs</code>, <code>Terminal</code>, <code>Voix et lecture audio</code>, <code>Connecteurs</code>, <code>Recherche de session</code>, <code>Goal</code>, <code>Orchestrator Mode</code> et <code>Quotas fournisseurs</code>). Sans aucun plugin optionnel (<code>dsh --profile web</code>), les fils de base et validations fonctionnent de façon autonome.</p>
+
+  <h3>Où signaler un bug ou poser une question ?</h3>
+  <p>Ouvre une issue sur le <a href="https://github.com/arnaudlewis/deepspark-public/issues">suivi d'issues public de DeepSpark</a> en précisant ta version macOS ou iOS et les étapes pour reproduire.</p>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <a class="brand" href="../">DeepSpark</a>
+    <nav aria-label="Pied de page">
+      <a href="../">Accueil</a>
+      <a href="../privacy/">Confidentialité</a>
+      <a href="https://github.com/arnaudlewis/deepspark-public/issues">Issues GitHub</a>
+      <a href="../../support/" hreflang="en" lang="en">English</a>
+    </nav>
+    <span>Licence MIT · Conçu pour @deepseek-ai/dsh</span>
+  </div>
+</footer>
+</body>
+</html>

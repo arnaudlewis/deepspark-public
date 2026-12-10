@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Confidentialité | DeepSpark</title>
+<meta name="description" content="Politique de confidentialité de DeepSpark iOS, iPadOS et macOS. Aucun serveur central, aucun SDK analytique et stockage local dans le Trousseau Apple.">
+<meta name="theme-color" content="#0b0b0f">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fonts/bricolage-v1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+
+<header class="wrap">
+  <nav class="topnav" aria-label="Navigation principale">
+    <a class="brand" href="../">
+      <svg class="mark" viewBox="0 0 1024 1024" aria-hidden="true">
+        <rect width="1024" height="1024" rx="220" fill="#15151b"/>
+        <path d="M 244 334 L 478 538 L 244 742" fill="none" stroke="#f6f6f8" stroke-width="98" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 658 256 Q 680.2 381.8 806 404 Q 680.2 426.2 658 552 Q 635.8 426.2 510 404 Q 635.8 381.8 658 256 Z" fill="#c8ff3d"/>
+      </svg>
+      DeepSpark
+    </a>
+    <div class="navend">
+      <a class="langlink" href="../../privacy/" hreflang="en" lang="en">English</a>
+      <a class="chipstore" href="https://github.com/arnaudlewis/deepspark-public/releases/latest">DMG macOS</a>
+    </div>
+  </nav>
+</header>
+
+<main id="main" class="doc">
+  <p class="eyebrow-line">Confidentialité</p>
+  <h1>Politique de confidentialité</h1>
+
+  <div class="clear">
+    <p>DeepSpark est un client natif open source et un superviseur macOS pour <code>@deepseek-ai/dsh</code>. DeepSpark n'exploite aucun serveur central, aucun SDK d'analyse, aucun traceur de plantage ni aucun réseau publicitaire.</p>
+  </div>
+
+  <h2>Collecte des données</h2>
+  <ul>
+    <li><strong>Connexions réseau</strong> : DeepSpark iOS et iPadOS se connectent directement à votre propre hôte Mac jumelé via votre réseau local ou votre réseau privé Tailscale. DeepSpark macOS exécute votre processus local <code>@deepseek-ai/dsh</code> sur votre Mac.</li>
+    <li><strong>Identifiants et jetons</strong> : les cookies de jumelage, les URL d'hôte et les identifiants sont stockés localement dans le Trousseau Apple (<code>HostCredentialStore</code>) ou dans votre répertoire local <code>$DSH_HOME</code> et ne sont jamais transmis à un tiers par DeepSpark.</li>
+    <li><strong>Fournisseurs de modèles et plugins</strong> : lorsque vous activez des fournisseurs ou des plugins sur votre hôte, les requêtes sont envoyées directement depuis votre hôte vers le service que vous avez configuré, selon ses propres conditions.</li>
+    <li><strong>Caméra, photothèque, micro et biométrie</strong> : la caméra sert uniquement à scanner les codes QR de jumelage ou joindre une photo ; la photothèque sert à joindre les images que vous sélectionnez ; le microphone enregistre vos instructions vocales lors de la dictée ; Face ID protège l'approbation des commandes sensibles.</li>
+  </ul>
+
+  <h2>Contact</h2>
+  <p>Pour toute question relative à la confidentialité ou au support, consultez la <a href="../support/">page d'assistance</a> ou ouvrez une issue sur le <a href="https://github.com/arnaudlewis/deepspark-public/issues">dépôt public DeepSpark</a>.</p>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <a class="brand" href="../">DeepSpark</a>
+    <nav aria-label="Pied de page">
+      <a href="../">Accueil</a>
+      <a href="../support/">Support</a>
+      <a href="https://github.com/arnaudlewis/deepspark-public/issues">Issues GitHub</a>
+      <a href="../../privacy/" hreflang="en" lang="en">English</a>
+    </nav>
+    <span>Licence MIT · Conçu pour @deepseek-ai/dsh</span>
+  </div>
+</footer>
+</body>
+</html>
