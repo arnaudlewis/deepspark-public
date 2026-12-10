@@ -578,7 +578,7 @@ p {
 
 .plugin-grid {
   list-style: none;
-  margin: 0 0 32px;
+  margin: 0;
   padding: 0;
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -605,32 +605,6 @@ p {
   font-size: 0.9375rem;
   line-height: 1.45;
   color: var(--text2);
-}
-
-.code-panel {
-  border-radius: 22px;
-  background: var(--card-elev);
-  box-shadow: inset 0 0 0 1px var(--line);
-  overflow: hidden;
-}
-
-.code-panel figcaption {
-  padding: 14px 20px;
-  border-bottom: 1px solid var(--line);
-  font: 650 0.875rem/1.3 var(--sys);
-  color: var(--muted);
-  display: flex;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-
-.code-panel pre {
-  margin: 0;
-  padding: 20px;
-  overflow-x: auto;
-  font: 500 0.875rem/1.6 var(--mono);
-  color: var(--text);
 }
 
 code {

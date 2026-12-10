@@ -141,14 +141,14 @@
         <li id="plugins-overview">
           <span class="tile-num">03 · Community Plugins</span>
           <h3>Modular @deepspark/*</h3>
-          <p>Core threads and approvals work standalone on a stock <code>dsh --profile web</code> Host. Add optional capabilities directly from iOS, macOS, or the CLI.</p>
+          <p>Core threads and approvals work standalone on a stock <code>dsh --profile web</code> Host. Add optional capabilities in one tap from the macOS or iOS apps.</p>
           <ul class="tile-points">
             <li>Planner/executor Orchestrator Mode and Swarm message board.</li>
             <li>Modular OAuth subscriptions, quotas, and live API model discovery.</li>
             <li>Supervised Host restart bridge for remote mobile reloads.</li>
           </ul>
           <div class="tile-actions">
-            <a class="inline-link" href="#plugins">See all 8 packages &amp; CLI install</a>
+            <a class="inline-link" href="#plugins">See all 8 packages</a>
           </div>
         </li>
       </ul>
@@ -162,7 +162,7 @@
           <p class="eyebrow-line">Plugins</p>
           <h2 id="h-plugins">Install only what you run.</h2>
         </div>
-        <p>Install packages inside the macOS Plugins window, under <strong>Studio &gt; Plugins</strong> on iOS, or directly into your DSH profile. Always install <code>@deepspark/providers-core</code> before any <code>@deepspark/provider-*</code> plugin.</p>
+        <p>Install or toggle packages directly from the macOS <strong>Plugins</strong> window or under <strong>Studio &gt; Plugins</strong> on iOS. Dependency order (<code>@deepspark/providers-core</code> before <code>@deepspark/provider-*</code>) is handled for you.</p>
       </div>
 
       <ul class="plugin-grid">
@@ -199,22 +199,6 @@
           <p>Authenticated Host restart status mirror and supervised remote restart endpoint.</p>
         </li>
       </ul>
-
-      <figure class="code-panel">
-        <figcaption id="cli-install-caption">
-          <span>Quick CLI install on macOS</span>
-          <span>Node &gt;= 24 · @deepseek-ai/dsh@0.2.3-alpha.3</span>
-        </figcaption>
-        <pre role="region" aria-labelledby="cli-install-caption" tabindex="0"><code>npm install -g @deepseek-ai/dsh@0.2.3-alpha.3
-dsh plugin --profile web add @deepspark/orchestrator-mode
-dsh plugin --profile web add @deepspark/providers-core
-dsh plugin --profile web add @deepspark/provider-claude
-dsh plugin --profile web add @deepspark/provider-codex
-dsh plugin --profile web add @deepspark/provider-xai
-dsh plugin --profile web add @deepspark/providers-api
-dsh plugin --profile web add @deepspark/swarm
-dsh plugin --profile web add @deepspark/host-control</code></pre>
-      </figure>
     </div>
   </section>
 

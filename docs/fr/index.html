@@ -141,14 +141,14 @@
         <li id="plugins-overview">
           <span class="tile-num">03 · Plugins communautaires</span>
           <h3>Suite @deepspark/*</h3>
-          <p>Les fils de base et les validations fonctionnent sans aucun plugin sur un profil <code>dsh --profile web</code> standard. Active des modules à la carte.</p>
+          <p>Les fils de base et les validations fonctionnent sans aucun plugin sur un profil <code>dsh --profile web</code> standard. Installe et active des modules en un clic depuis les apps macOS ou iOS.</p>
           <ul class="tile-points">
             <li>Mode Orchestrator (planificateur / exécuteur) et tableau Swarm.</li>
             <li>Fournisseurs OAuth modulaires, quotas et découverte de modèles API.</li>
             <li>Pont de redémarrage supervisé pour recharger l'hôte depuis iOS.</li>
           </ul>
           <div class="tile-actions">
-            <a class="inline-link" href="#plugins">Voir les 8 paquets et commandes CLI</a>
+            <a class="inline-link" href="#plugins">Voir les 8 paquets</a>
           </div>
         </li>
       </ul>
@@ -162,7 +162,7 @@
           <p class="eyebrow-line">Plugins</p>
           <h2 id="h-plugins">Installe juste ce qu'il te faut.</h2>
         </div>
-        <p>Installe les paquets depuis la fenêtre Plugins macOS, depuis <strong>Studio &gt; Plugins</strong> sur iOS ou en CLI. Installe toujours <code>@deepspark/providers-core</code> avant les plugins <code>@deepspark/provider-*</code>.</p>
+        <p>Installe et active les paquets directement depuis la fenêtre <strong>Plugins</strong> sur macOS ou dans <strong>Studio &gt; Plugins</strong> sur iOS. L'ordre des dépendances (<code>@deepspark/providers-core</code> avant <code>@deepspark/provider-*</code>) est géré automatiquement.</p>
       </div>
 
       <ul class="plugin-grid">
@@ -199,22 +199,6 @@
           <p>État du redémarrage et endpoint supervisé de redémarrage à distance.</p>
         </li>
       </ul>
-
-      <figure class="code-panel">
-        <figcaption id="cli-install-caption">
-          <span>Installation rapide en ligne de commande sur macOS</span>
-          <span>Node &gt;= 24 · @deepseek-ai/dsh@0.2.3-alpha.3</span>
-        </figcaption>
-        <pre role="region" aria-labelledby="cli-install-caption" tabindex="0"><code>npm install -g @deepseek-ai/dsh@0.2.3-alpha.3
-dsh plugin --profile web add @deepspark/orchestrator-mode
-dsh plugin --profile web add @deepspark/providers-core
-dsh plugin --profile web add @deepspark/provider-claude
-dsh plugin --profile web add @deepspark/provider-codex
-dsh plugin --profile web add @deepspark/provider-xai
-dsh plugin --profile web add @deepspark/providers-api
-dsh plugin --profile web add @deepspark/swarm
-dsh plugin --profile web add @deepspark/host-control</code></pre>
-      </figure>
     </div>
   </section>
 
