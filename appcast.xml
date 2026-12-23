@@ -1,0 +1,20 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>DeepSpark</title>
+        <sparkle:bundleIdentifier>app.deepspark.macos</sparkle:bundleIdentifier>
+        <item>
+            <title>0.1.0</title>
+            <pubDate>Wed, 23 Dec 2026 18:12:22 +0100</pubDate>
+            <sparkle:version>1798045880</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/arnaudlewis/deepspark-public/releases/download/macos-v0.1.0/DeepSpark.dmg" length="17286426" type="application/octet-stream" sparkle:edSignature="kYNy9O6olOHvsDx7rWh1HEl2E6HjpaPEMnhMDBHIWtGY328sDtxDFJA/dE3HBged54K3bEHAAyAemEV9ox/GDg=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: wOprP1ntlCbJ7yYo7S0sXvRl0u0C86Bj72vub5sD0YFeZ6nRxJpgDNJsa2WB26FauXNd+H3cjZyhDz2wEFIiBQ==
+length: 1224
+-->
